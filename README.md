@@ -2,8 +2,8 @@
 
 [![License](https://img.shields.io/badge/License-Free%20to%20use-blue.svg)](LICENSE)
 
-Lagoon is a fast, minimal web console for Apache Kafka: browse and search messages, follow topics live, export and import
-messages exactly, and manage topics, consumer groups, schemas, connectors and ACLs. Alerts tell your team in Slack, Teams, PagerDuty or a webhook when a consumer group falls behind or a broker goes down. One Docker image, many clusters.
+Lagoon is a web console for Apache Kafka. Search messages, manage your clusters and catch problems early with built-in
+alerting. Single sign-on, roles and an audit log keep every change secure and traceable. It ships as a single Docker image.
 
 ---
 
