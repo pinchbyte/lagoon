@@ -5,8 +5,6 @@
 Lagoon is a full-featured web console for Apache Kafka: search, inspect and manage your clusters from one place.
 Role-based access, alerting and multi-cluster support, shipped as a single Docker image with no extra infrastructure.
 
----
-
 ## Quick start
 
 ```bash
@@ -18,22 +16,18 @@ docker run -p 127.0.0.1:8080:8080 \
   ghcr.io/pinchbyte/lagoon
 ```
 
-Without a login the console shows nothing, unless `LAGOON_ACCESS_ANONYMOUSROLE` opens it: `VIEWER` lets everyone who
-can reach it read every message. Fine on your own machine: the port is only open on this machine (`127.0.0.1`), and
-`LAGOON_ALLOWEDHOSTS_0=localhost` makes the console answer only to `localhost`, so a web page can't reach it through
-another name (DNS rebinding); elsewhere, configure a login (see the [documentation](https://lagoon.pinchbyte.com/docs/)).
+Open http://localhost:8080.
 
-Open http://localhost:8080. To try it without a Kafka of your own, [Getting started](https://lagoon.pinchbyte.com/docs/getting-started/)
-has a compose file with a Kafka and Lagoon to copy.
+This example is for local use only: it gives read access without a login. For any other setup, configure a login
+(see the [documentation](https://lagoon.pinchbyte.com/docs/)).
 
----
+No Kafka cluster at hand? [Getting started](https://lagoon.pinchbyte.com/docs/getting-started/) has a Compose file
+with Kafka and Lagoon.
 
 ## Documentation
 
-Everything else (configuration, roles and login, searching, formats and masking, alerting, Kubernetes and operations)
-is in the documentation: https://lagoon.pinchbyte.com/docs/
+https://lagoon.pinchbyte.com/docs/
 
 ## License
 
-Lagoon is proprietary software, free for anyone to use, also commercially and in production; its source code is not
-public. Some features may need a paid license later. The terms are in [LICENSE](LICENSE) (the Lagoon License).
+Lagoon is proprietary software, free to use, including commercially and in production. See [LICENSE](LICENSE).
