@@ -3,7 +3,7 @@
 [![License](https://img.shields.io/badge/License-Free%20to%20use-blue.svg)](LICENSE)
 
 Lagoon is a full-featured web console for Apache Kafka: search, inspect and manage your clusters from one place.
-Role-based access, alerting and multi-cluster support, shipped as a single Docker image.
+Role-based access, alerting and multi-cluster support, shipped as a single Docker image with no extra infrastructure.
 
 ---
 
